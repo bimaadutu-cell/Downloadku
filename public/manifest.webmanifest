@@ -1,0 +1,51 @@
+{
+  "name": "DownloadKu — Universal Media Downloader",
+  "short_name": "DownloadKu",
+  "description": "Unduh video & audio tanpa watermark dari 21+ platform media sosial. Cepat, aman, realtime. Developed by BimzOfficial.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "lang": "id",
+  "categories": ["utilities", "multimedia"],
+  "icons": [
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Downloader",
+      "url": "/#downloader",
+      "description": "Unduh video dari tautan"
+    },
+    {
+      "name": "Convert MP3",
+      "url": "/#convert",
+      "description": "Konversi video ke MP3"
+    },
+    {
+      "name": "Tools Generator",
+      "url": "/#tools",
+      "description": "IQC, IG, dan AM Fhoto generator"
+    }
+  ]
+}
